@@ -113,6 +113,3 @@ Possible future improvements include:
 Computer Engineering Student
 
 
-## Project Status
-
-**Completed — Exploratory Data Analysis & Business Insights**
