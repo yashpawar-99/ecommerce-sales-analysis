@@ -109,5 +109,3 @@ Possible future improvements include:
 ## Author
 
 **Yash Pawar**
-
-Computer Engineering Student
