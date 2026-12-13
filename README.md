@@ -87,12 +87,12 @@ The project contains visualizations covering:
 
 Selected img visualizations are stored in the `visuals/` directory.
 
-
 ## Detailed Business Insights
 
 For the complete conclusions and detailed business recommendations:
 
 [View Final Business Insights](Final_Business_Insights.md)
+
 
 
 ## Future Improvements
